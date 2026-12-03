@@ -3,7 +3,7 @@ class DateExt {
         return {
             id: 'DateExtension',
             name: 'Date',
-            docsuri: ''
+            docsuri: 'https://raw.githubusercontent.com/Rauchmn/extension-gallery.github.io/refs/heads/main/docs/date-ext-Docs.md'
             blocks: [{
                 opcode: 'get',
                 blockType: Scratch.BlockType.REPORTER,
