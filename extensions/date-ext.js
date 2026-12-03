@@ -3,6 +3,7 @@ class DateExt {
         return {
             id: 'DateExtension',
             name: 'Date',
+            docsuri: ''
             blocks: [{
                 opcode: 'get',
                 blockType: Scratch.BlockType.REPORTER,
