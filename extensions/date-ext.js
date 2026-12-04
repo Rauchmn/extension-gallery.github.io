@@ -4,6 +4,7 @@ function(Scratch) {
   if (!Scratch.extensions.unsandboxed) {
     throw new Error('Date extension must run unsandboxed');
 }
+    class DateExt {
     getInfo() {
         return {
             id: 'DateExtension',
