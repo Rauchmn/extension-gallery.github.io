@@ -1,4 +1,4 @@
-class DateExt {
+function(Scratch) {
     'use strict';
 
   if (!Scratch.extensions.unsandboxed) {
