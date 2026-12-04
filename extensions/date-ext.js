@@ -1,4 +1,4 @@
-function(Scratch) {
+(function(Scratch) {
     'use strict';
 
   if (!Scratch.extensions.unsandboxed) {
@@ -9,7 +9,7 @@ function(Scratch) {
         return {
             id: 'DateExtension',
             name: 'Date',
-            docsuri: 'https://github.com/Rauchmn/extension-gallery.github.io/blob/main/docs/date-ext-Docs.md',
+            docsURI: 'https://github.com/Rauchmn/extensions.rauchmn.github.io/blob/main/docs/date-ext-Docs.md',
             blocks: [{
                 opcode: 'get',
                 blockType: Scratch.BlockType.REPORTER,
