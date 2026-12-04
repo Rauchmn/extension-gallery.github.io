@@ -1,4 +1,9 @@
 class DateExt {
+    'use strict';
+
+  if (!Scratch.extensions.unsandboxed) {
+    throw new Error('This Hello World example must run unsandboxed');
+}
     getInfo() {
         return {
             id: 'DateExtension',
