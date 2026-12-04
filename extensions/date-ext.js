@@ -2,7 +2,7 @@ class DateExt {
     'use strict';
 
   if (!Scratch.extensions.unsandboxed) {
-    throw new Error('This Hello World example must run unsandboxed');
+    throw new Error('Date extension must run unsandboxed!');
 }
     getInfo() {
         return {
