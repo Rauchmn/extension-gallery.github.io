@@ -25,3 +25,4 @@ function(Scratch) {
 }
 
 Scratch.extensions.register(new DateExt());
+    })(Scratch);
