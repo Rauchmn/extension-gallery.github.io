@@ -7,6 +7,3 @@ It is really simple, it uses the JavaScript <code>Date()</code> (It is super acc
 > So if you are not sure of using it, **DO NOT USE IT!**
 
 
-
-
-(I know that it feels empty.)
